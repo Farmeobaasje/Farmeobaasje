@@ -123,15 +123,13 @@ I am especially interested in teams that value practical problem-solving, rapid 
 
 ---
 
-## 📈 GitHub Activity
+## 📈 Current Focus
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Farmeobaasje&show_icons=true&hide_border=true" alt="GitHub stats">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Farmeobaasje&layout=compact&hide_border=true" alt="Top languages">
-</p>
+- Building practical AI-assisted developer tools
+- Embedded C and bare-metal systems
+- React and TypeScript applications
+- Reproducible builds, testing and release workflows
+- Turning real-world problems into working software
 
 ---
 
