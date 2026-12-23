@@ -13,6 +13,14 @@
 
 ## Projects
 
+<a href="https://github.com/Farmeobaasje/NightShift"><img src="https://raw.githubusercontent.com/Farmeobaasje/NightShift/main/docs/images/start.webp" alt="Mission Control, the start screen of NightShift" width="100%"></a>
+
+### [NightShift](https://github.com/Farmeobaasje/NightShift)
+
+An autonomous developer that works on your own Windows PC. You describe what you want, a local AI model builds it, and NightShift checks every round with real builds, tests and a browser. A claim by the model does not count as proof. Currently a release candidate.
+
+`Python` `TypeScript` `React` `Docker` `Ollama` · [Source](https://github.com/Farmeobaasje/NightShift)
+
 <a href="https://github.com/Farmeobaasje/PocketFold"><img src="https://raw.githubusercontent.com/Farmeobaasje/PocketFold/main/docs/images/banner.webp" alt="PocketFold on a foldable and on a regular phone" width="100%"></a>
 
 ### [PocketFold](https://github.com/Farmeobaasje/PocketFold)
