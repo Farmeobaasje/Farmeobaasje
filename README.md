@@ -1,139 +1,51 @@
 <h1 align="center">Hi, I'm Terry 👋</h1>
 
 <p align="center">
-  <b>Self-taught Software Developer | AI-assisted Development | React, TypeScript & Embedded C</b><br>
-  <i>I turn practical problems into structured, working software using AI-assisted research, implementation and validation.</i>
+  <b>I used to build with my hands. Now I build with code.</b><br>
+  Self-taught developer in Almere, the Netherlands. I make web apps, developer tools and software that runs close to the hardware.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Farmeobaasje/KittenHATS"><b>KittenHATS</b></a> •
-  <a href="https://github.com/Farmeobaasje/bestek"><b>Bestek</b></a>
+  <a href="https://terryvandenende.nl/"><b>Website</b></a> ·
+  <a href="https://www.linkedin.com/in/terry-van-den-ende-774130152/"><b>LinkedIn</b></a> ·
+  <a href="https://terryvandenende.nl/pocketfold/"><b>Play PocketFold</b></a>
 </p>
 
----
+## Projects
 
-## 👷 From construction to software
+<a href="https://github.com/Farmeobaasje/PocketFold"><img src="https://raw.githubusercontent.com/Farmeobaasje/PocketFold/main/docs/images/banner.webp" alt="PocketFold on a foldable and on a regular phone" width="100%"></a>
 
-I come from a professional construction background rather than a traditional software-engineering path.
+### [PocketFold](https://github.com/Farmeobaasje/PocketFold)
 
-After years of practical technical work, I started teaching myself software development with the help of modern AI tools. My focus is not simply generating code, but understanding problems, structuring projects, reviewing results, testing assumptions and turning ideas into working software.
+Play your own retro games in the browser. Half-fold a foldable phone and it becomes a handheld, with the game above the fold and the buttons below it. It also works on regular phones, tablets and computers. Games and saves stay on your own device. It includes Star Chime, a GBA game I made.
 
-My portfolio currently focuses on AI-assisted software development, developer tooling, automation and embedded systems.
+`JavaScript` `C++` `Emulator cores` · [Play online](https://terryvandenende.nl/pocketfold/) · [Source](https://github.com/Farmeobaasje/PocketFold)
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Farmeobaasje/bestek"><img src="https://raw.githubusercontent.com/Farmeobaasje/bestek/main/assets/social-preview.png" alt="Bestek: the spec your AI builds from" width="100%"></a>
+      <h3><a href="https://github.com/Farmeobaasje/bestek">Bestek</a></h3>
+      <p>In Dutch construction, the <i>bestek</i> is the specification that contractors build from. This app does the same for software: it interviews you about your idea and writes the requirements, architecture and rules for Cline, Cursor or Claude Code.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>Vite</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Farmeobaasje/KittenHATS"><img src="https://raw.githubusercontent.com/Farmeobaasje/KittenHATS/main/assets/Themes/aqua/en/_preview_aqua_en.png" alt="KittenHATS buttons: Play, Settings, Language, PIN and Back" width="100%"></a>
+      <h3><a href="https://github.com/Farmeobaasje/KittenHATS">KittenHATS</a></h3>
+      <p>A child-friendly start screen for modified Nintendo Switch consoles. Children get one big button, and the maintenance menu stays behind a PIN. It runs before the firmware, without an operating system underneath.</p>
+      <p><code>C99</code> <code>Bare metal</code> <code>LVGL</code></p>
+    </td>
+  </tr>
+</table>
 
-## 🚀 Featured Projects
+**Also on GitHub:** two Android apps in Kotlin and Jetpack Compose. [Codecraft](https://github.com/Farmeobaasje/Codecraft) is a GitHub repository explorer, and [MatchMind](https://github.com/Farmeobaasje/MatchMind) combines live football data with AI analysis.
 
-### 🐱 KittenHATS
+## From construction to software
 
-A child-friendly boot interface for modified Nintendo Switch systems.
+I worked in construction for years before I taught myself to program with the help of AI tools. The habit that carried over is simple: work from a clear plan, and check the work before you hand it over.
 
-KittenHATS is a standalone bare-metal C payload that provides a simplified KIDS boot route while keeping administrative boot access behind a PIN.
+AI helps me with research, code, debugging and review. The product decisions, the builds, the testing and the final check are mine.
 
-**Technical highlights:**
+## Work with me
 
-- Bare-metal C99
-- Hekate BDK
-- LVGL
-- FatFs
-- PIN-gated administration
-- KIDS and CLEAN boot routing
-- Reproducible builds
-- Hardware-oriented debugging
-- Release and validation workflow
-
-[View KittenHATS](https://github.com/Farmeobaasje/KittenHATS)
-
-### 🧠 Bestek
-
-An AI-powered project discovery and blueprint-generation platform.
-
-Bestek interviews users about their software idea and produces structured project context for AI coding tools, including requirements, architecture, roadmaps, engineering rules and Memory Bank files.
-
-**Technical highlights:**
-
-- React
-- TypeScript
-- AI-provider integration
-- Deterministic generators
-- Structured project definitions
-- Developer tooling
-- Testing and validation
-- Export and bootstrap workflows
-
-[View Bestek](https://github.com/Farmeobaasje/bestek)
-
----
-
-## 🛠 Technologies and Skills
-
-<p>
-  <img src="https://img.shields.io/badge/C-C99-555555?logo=c" alt="C99">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black" alt="React">
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?logo=github" alt="GitHub">
-  <img src="https://img.shields.io/badge/LVGL-2B7CB3" alt="LVGL">
-  <img src="https://img.shields.io/badge/Embedded-Bare%20Metal-orange" alt="Embedded Bare Metal">
-  <img src="https://img.shields.io/badge/AI--assisted-development-purple" alt="AI-assisted development">
-</p>
-
-- Software architecture
-- AI-assisted development
-- Technical research
-- Debugging and validation
-- Embedded C
-- React and TypeScript
-- Git and release workflows
-- Documentation and project structuring
-
----
-
-## 🤖 How I work with AI
-
-I use AI as a development accelerator for:
-
-- technical research;
-- implementation proposals;
-- debugging;
-- code review;
-- architecture;
-- documentation;
-- release preparation.
-
-I remain responsible for product decisions, source inspection, builds, testing and final validation.
-
-My workflow combines AI-assisted development with structured project context, source verification and practical testing.
-
----
-
-## 💼 Open to opportunities
-
-I am currently open to opportunities involving:
-
-- software development;
-- AI-assisted development;
-- automation;
-- developer tooling;
-- technical prototyping;
-- embedded systems;
-- React and TypeScript.
-
-I am especially interested in teams that value practical problem-solving, rapid learning, technical curiosity and portfolio-based ability.
-
----
-
-## 📈 Current Focus
-
-- Building practical AI-assisted developer tools
-- Embedded C and bare-metal systems
-- React and TypeScript applications
-- Reproducible builds, testing and release workflows
-- Turning real-world problems into working software
-
----
-
-## 📫 Contact
-
-- GitHub: [Farmeobaasje](https://github.com/Farmeobaasje)
-- Open to opportunities and technical collaborations
+I'm open to work in software development, automation, developer tooling, prototyping and embedded systems. Send me a message on [LinkedIn](https://www.linkedin.com/in/terry-van-den-ende-774130152/) or through [my website](https://terryvandenende.nl/).
