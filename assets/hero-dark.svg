@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.mute{fill:#9fb0c3}.fa{fill:#ff9447}.fi{fill:#7fb0ea}.fk{fill:#5fd0a5}.fm{fill:#ffd479}
+.l{fill:none;stroke:#7fb0ea;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.thin{fill:none;stroke:#2f4f7a;stroke-width:1.5;stroke-linecap:round}
+.la{stroke:#ff9447}.lk{stroke:#5fd0a5}.room{fill:#101a2b}.slab{fill:#7fb0ea}
+.draw{stroke-dasharray:1;animation:draw 1.4s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+.lift{animation:lift 5s ease-in-out infinite alternate}@keyframes lift{from{transform:translateY(-34px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><text x="50" y="50" font-size="14" class="m mute" >ALMERE, THE NETHERLANDS</text><text x="48" y="104" font-size="46" class="" font-weight="700">Terry van den Ende</text><text x="50" y="146" font-size="23" class="" >I used to build with my hands.</text><text x="50" y="178" font-size="23" class="fa" font-weight="700">Now I build with code.</text><path d="M762 276V40M784 280V40M762 40l22 24-22 24 22 24-22 24 22 24-22 24 22 24-22 24 22 24" pathLength="1" class="l draw" style="animation-delay:0.4s"/><path d="M540 40H846M540 40l233-26 73 26M560 40V52H846V40M773 14V40" pathLength="1" class="l draw" style="animation-delay:0.6s"/><path d="M816 52h26v26h-26z" class="slab"/><clipPath id="c"><rect x="500" y="52" width="160" height="220"/></clipPath><g clip-path="url(#c)"><g class="lift"><path d="M600 0V120M600 120l-34 22M600 120l34 22" class="l"/><rect x="562" y="142" width="76" height="46" rx="4" class="l la room"/><text x="600" y="173" font-size="24" class="m fa" text-anchor="middle" font-weight="700">&lt;/&gt;</text></g></g><path d="M44 300L460 226L876 300z" class="room"/><path d="M44 298L460 226L876 298" pathLength="1" class="l draw" style="animation-delay:1s"/><path d="M44 296H876v4H44z" class="slab"/><circle cx="460" cy="266" r="17" class="l"/><path d="M460 249v34M443 266h34" class="l"/></svg>

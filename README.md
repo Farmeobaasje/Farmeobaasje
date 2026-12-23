@@ -1,59 +1,42 @@
-<h1 align="center">Hi, I'm Terry 👋</h1>
+<p><a href="https://terryvandenende.nl/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Terry van den Ende, Almere, the Netherlands. I used to build with my hands. Now I build with code." width="100%" align="top"></picture></a><a href="https://github.com/Farmeobaasje/PocketFold"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/pocketfold-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/pocketfold-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/pocketfold-dark.svg"><img src="assets/pocketfold-light.svg" alt="Floor 3, PocketFold: nine handhelds and consoles in one browser tab." width="100%" align="top"></picture></a><a href="https://github.com/Farmeobaasje/NightShift"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/nightshift-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/nightshift-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/nightshift-dark.svg"><img src="assets/nightshift-light.svg" alt="Floor 2, NightShift: a local AI model builds your project, and every round is checked." width="100%" align="top"></picture></a><a href="https://github.com/Farmeobaasje/bestek"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bestek-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/bestek-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/bestek-dark.svg"><img src="assets/bestek-light.svg" alt="Floor 1, Bestek: interviews you about your idea and writes the spec." width="100%" align="top"></picture></a><a href="https://github.com/Farmeobaasje/KittenHATS"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/kittenhats-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/kittenhats-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/kittenhats-dark.svg"><img src="assets/kittenhats-light.svg" alt="Foundation, KittenHATS: a child-friendly start screen that runs before the firmware." width="100%" align="top"></picture></a></p>
 
 <p align="center">
-  <b>I used to build with my hands. Now I build with code.</b><br>
-  Self-taught developer in Almere, the Netherlands. I make web apps, developer tools and software that runs close to the hardware.
-</p>
-
-<p align="center">
+  <a href="https://terryvandenende.nl/pocketfold/"><b>Play PocketFold</b></a> ·
   <a href="https://terryvandenende.nl/"><b>Website</b></a> ·
-  <a href="https://www.linkedin.com/in/terry-van-den-ende-774130152/"><b>LinkedIn</b></a> ·
-  <a href="https://terryvandenende.nl/pocketfold/"><b>Play PocketFold</b></a>
+  <a href="https://www.linkedin.com/in/terry-van-den-ende-774130152/"><b>LinkedIn</b></a><br>
+  <sub>Every floor is a link. Go inside.</sub>
 </p>
 
-## Projects
-
-<a href="https://github.com/Farmeobaasje/NightShift"><img src="https://raw.githubusercontent.com/Farmeobaasje/NightShift/main/docs/images/start.webp" alt="Mission Control, the start screen of NightShift" width="100%"></a>
-
-### [NightShift](https://github.com/Farmeobaasje/NightShift)
-
-An autonomous developer that works on your own Windows PC. You describe what you want, a local AI model builds it, and NightShift checks every round with real builds, tests and a browser. A claim by the model does not count as proof. Currently a release candidate.
-
-`Python` `TypeScript` `React` `Docker` `Ollama` · [Source](https://github.com/Farmeobaasje/NightShift)
-
-<a href="https://github.com/Farmeobaasje/PocketFold"><img src="https://raw.githubusercontent.com/Farmeobaasje/PocketFold/main/docs/images/banner.webp" alt="PocketFold on a foldable and on a regular phone" width="100%"></a>
+## Behind the walls
 
 ### [PocketFold](https://github.com/Farmeobaasje/PocketFold)
 
-Play your own retro games in the browser. Half-fold a foldable phone and it becomes a handheld, with the game above the fold and the buttons below it. It also works on regular phones, tablets and computers. Games and saves stay on your own device. It includes Star Chime, a GBA game I made.
+Emulators compiled to WebAssembly run nine systems in the browser, from Game Boy to PS Vita. The site is plain JavaScript and PHP, without a framework or a package manager. On a half-folded phone the picture and the buttons line up with the hinge. The Windows version is a small C# window that serves the same page from inside the PC, so games and saves never leave the device.
 
-`JavaScript` `C++` `Emulator cores` · [Play online](https://terryvandenende.nl/pocketfold/) · [Source](https://github.com/Farmeobaasje/PocketFold)
+<a href="https://github.com/Farmeobaasje/PocketFold"><img src="https://raw.githubusercontent.com/Farmeobaasje/PocketFold/main/docs/images/demo.webp" alt="Star Chime, the GBA game I made, played on a foldable and on a regular phone" width="100%"></a>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Farmeobaasje/bestek"><img src="https://raw.githubusercontent.com/Farmeobaasje/bestek/main/assets/social-preview.png" alt="Bestek: the spec your AI builds from" width="100%"></a>
-      <h3><a href="https://github.com/Farmeobaasje/bestek">Bestek</a></h3>
-      <p>In Dutch construction, the <i>bestek</i> is the specification that contractors build from. This app does the same for software: it interviews you about your idea and writes the requirements, architecture and rules for Cline, Cursor or Claude Code.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>Vite</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Farmeobaasje/KittenHATS"><img src="https://raw.githubusercontent.com/Farmeobaasje/KittenHATS/main/assets/Themes/aqua/en/_preview_aqua_en.png" alt="KittenHATS buttons: Play, Settings, Language, PIN and Back" width="100%"></a>
-      <h3><a href="https://github.com/Farmeobaasje/KittenHATS">KittenHATS</a></h3>
-      <p>A child-friendly start screen for modified Nintendo Switch consoles. Children get one big button, and the maintenance menu stays behind a PIN. It runs before the firmware, without an operating system underneath.</p>
-      <p><code>C99</code> <code>Bare metal</code> <code>LVGL</code></p>
-    </td>
-  </tr>
-</table>
+<sub>Star Chime, the GBA game I made, on a foldable and on a regular phone. [Play it in your browser](https://terryvandenende.nl/pocketfold/).</sub>
 
-**Also on GitHub:** two Android apps in Kotlin and Jetpack Compose. [Codecraft](https://github.com/Farmeobaasje/Codecraft) is a GitHub repository explorer, and [MatchMind](https://github.com/Farmeobaasje/MatchMind) combines live football data with AI analysis.
+### [NightShift](https://github.com/Farmeobaasje/NightShift)
 
-## From construction to software
+A local model writes the code, and it doesn't get to grade its own work. After every round NightShift starts a clean Docker container without internet and runs the build, the tests and a real browser. What fails goes back to the model, and every round is saved in the run's own Git history. Release candidate, Windows.
 
-I worked in construction for years before I taught myself to program with the help of AI tools. The habit that carried over is simple: work from a clear plan, and check the work before you hand it over.
+### [Bestek](https://github.com/Farmeobaasje/bestek)
 
-AI helps me with research, code, debugging and review. The product decisions, the builds, the testing and the final check are mine.
+In Dutch construction, the *bestek* is the document that contractors build from. This one is for software: an interview goes in; requirements, architecture and rules for Cline, Cursor or Claude Code come out. Fixed generators do the writing where they can, with AI for the complex cases. There is no backend, so projects stay in your browser.
 
-## Work with me
+### [KittenHATS](https://github.com/Farmeobaasje/KittenHATS)
 
-I'm open to work in software development, automation, developer tooling, prototyping and embedded systems. Send me a message on [LinkedIn](https://www.linkedin.com/in/terry-van-den-ende-774130152/) or through [my website](https://terryvandenende.nl/).
+A bare-metal C program for a modified Nintendo Switch that starts before the firmware. Children get one big button. Maintenance sits behind a PIN, checked as a salted SHA-256 hash by the processor's own security engine. The whole program is 127,625 bytes.
+
+Also in Kotlin and Jetpack Compose: [Codecraft](https://github.com/Farmeobaasje/Codecraft), a GitHub explorer for Android, and [MatchMind](https://github.com/Farmeobaasje/MatchMind), football data with AI analysis.
+
+<p><a href="https://github.com/Farmeobaasje?tab=repositories"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/log-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/log-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/log-dark.svg"><img src="assets/log-light.svg" alt="Site log: my latest public commits, and the languages in my public repositories." width="100%" align="top"></picture></a></p>
+
+<sub>This page is code too. [One Python script](build.py) without dependencies draws the building as animated SVG, and a [GitHub Action](.github/workflows/site-log.yml) updates the site log every day from my public commits.</sub>
+
+## The builder
+
+I worked in construction for years before I taught myself to program with the help of AI tools. I still work the same way: start from a clear plan, and check the work before you hand it over. AI helps me with research, code and review. The decisions, the testing and the final check are mine.
+
+I'm open to work in software development, automation, developer tooling, prototyping and embedded systems. Reach me on [LinkedIn](https://www.linkedin.com/in/terry-van-den-ende-774130152/) or through [my website](https://terryvandenende.nl/).

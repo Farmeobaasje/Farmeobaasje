@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 384" width="440" height="384"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.mute{fill:#9fb0c3}.fa{fill:#ff9447}.fi{fill:#7fb0ea}.fk{fill:#5fd0a5}.fm{fill:#ffd479}
+.l{fill:none;stroke:#7fb0ea;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.thin{fill:none;stroke:#2f4f7a;stroke-width:1.5;stroke-linecap:round}
+.la{stroke:#ff9447}.lk{stroke:#5fd0a5}.room{fill:#101a2b}.slab{fill:#7fb0ea}
+.draw{stroke-dasharray:1;animation:draw 1.4s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+.w{stroke-dasharray:1;animation:w 6s infinite}@keyframes w{0%,8%{stroke-dashoffset:1}38%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.dot{animation:dot 1.2s infinite}@keyframes dot{0%,60%,100%{transform:none}30%{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="8" y="0" width="424" height="384" class="room"/><path d="M8 384V0" pathLength="1" class="l draw" style="animation-delay:0.3s"/><path d="M432 384V0" pathLength="1" class="l draw" style="animation-delay:0.3s"/><rect x="8" y="376" width="424" height="8" class="slab"/><g transform="translate(95 12)">
+<path d="M12 24h68a6 6 0 0 1 6 6v36a6 6 0 0 1-6 6H40l-14 14V72H12a6 6 0 0 1-6-6V30a6 6 0 0 1 6-6z" class="l"/><circle cx="30" cy="48" r="4" class="fa dot" style="animation-delay:0.0s"/><circle cx="46" cy="48" r="4" class="fa dot" style="animation-delay:0.15s"/><circle cx="62" cy="48" r="4" class="fa dot" style="animation-delay:0.3s"/>
+<path d="M92 104h16M102 98l7 6-7 6" class="l la"/>
+<path d="M122 6h88l24 24v138H122z" class="l"/><path d="M210 6v24h24" class="l"/>
+<path d="M136 46H214" pathLength="1" class="l w" style="animation-delay:0.0s"/><path d="M136 63H198" pathLength="1" class="l w" style="animation-delay:0.5s"/><path d="M136 80H220" pathLength="1" class="l w" style="animation-delay:1.0s"/><path d="M136 97H190" pathLength="1" class="l w" style="animation-delay:1.5s"/><text x="136" y="30" font-size="13" class="m fa" font-weight="700">SPEC</text>
+<path d="M140 156v-30l20-14 20 14v30zM180 134h38v22h-38M154 156v-14h12v14M194 134v22" pathLength="1" class="l la w" style="animation-delay:2s"/></g><text x="28" y="220" font-size="13" class="m fa" >FLOOR 1 · THE DRAWING OFFICE</text><text x="28" y="254" font-size="30" class="" font-weight="700">Bestek</text><text x="28" y="284" font-size="17" class="" >Interviews you about your idea and writes the</text><text x="28" y="307" font-size="17" class="" >spec that your AI coding tools build from.</text><text x="28" y="360" font-size="14" class="m mute" >TypeScript · React · local-first</text></svg>

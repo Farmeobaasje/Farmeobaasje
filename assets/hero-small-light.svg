@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#14202e}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.mute{fill:#50617a}.fa{fill:#c24c0a}.fi{fill:#1d4f91}.fk{fill:#1a7f5a}.fm{fill:#c98a00}
+.l{fill:none;stroke:#1d4f91;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.thin{fill:none;stroke:#b4c9e3;stroke-width:1.5;stroke-linecap:round}
+.la{stroke:#c24c0a}.lk{stroke:#1a7f5a}.room{fill:#f3f7fc}.slab{fill:#1d4f91}
+.draw{stroke-dasharray:1;animation:draw 1.4s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+.lift{animation:lift 5s ease-in-out infinite alternate}@keyframes lift{from{transform:translateY(-34px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><text x="20" y="32" font-size="14" class="m mute" >ALMERE, THE NETHERLANDS</text><text x="19" y="78" font-size="38" class="" font-weight="700">Terry van den Ende</text><text x="20" y="116" font-size="22" class="" >I used to build with my hands.</text><text x="20" y="146" font-size="22" class="fa" font-weight="700">Now I build with code.</text><path d="M2 290L220 190L438 290z" class="room"/><path d="M2 288L220 190L438 288" pathLength="1" class="l draw" style="animation-delay:1s"/><path d="M2 286H438v4H2z" class="slab"/><circle cx="220" cy="256" r="17" class="l"/><path d="M220 239v34M203 256h34" class="l"/></svg>

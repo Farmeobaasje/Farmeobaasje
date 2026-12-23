@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" width="880" height="200"><style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}
+.m{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+.mute{fill:#9fb0c3}.fa{fill:#ff9447}.fi{fill:#7fb0ea}.fk{fill:#5fd0a5}.fm{fill:#ffd479}
+.l{fill:none;stroke:#7fb0ea;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.thin{fill:none;stroke:#2f4f7a;stroke-width:1.5;stroke-linecap:round}
+.la{stroke:#ff9447}.lk{stroke:#5fd0a5}.room{fill:#101a2b}.slab{fill:#7fb0ea}
+.draw{stroke-dasharray:1;animation:draw 1.4s ease-out backwards}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+.run{animation:run 2.6s linear infinite}@keyframes run{from{transform:translateX(75px)}to{transform:translateX(-75px)}}
+.hop{animation:hop 2.6s infinite}@keyframes hop{0%,46%,78%,100%{transform:none}62%{transform:translateY(-27px)}}
+.press{animation:press 2.6s infinite}@keyframes press{0%,42%,60%,100%{fill-opacity:.25}46%,56%{fill-opacity:1}}
+.bob{animation:bob 1.3s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="70" y="0" width="780" height="200" class="room"/><path d="M346 0V192" class="thin"/><path d="M30 0V200M22 199H38" class="thin"/><circle cx="30" cy="100" r="15" class="l room" style="stroke-width:1.5"/><text x="30" y="105" font-size="15" class="m" text-anchor="middle">3</text><path d="M70 200V0" pathLength="1" class="l draw" style="animation-delay:0.8999999999999999s"/><path d="M850 200V0" pathLength="1" class="l draw" style="animation-delay:0.8999999999999999s"/><rect x="70" y="192" width="780" height="8" class="slab"/><g transform="translate(82 9)">
+<clipPath id="s"><rect x="60" y="13" width="130" height="66" rx="3"/></clipPath>
+<rect x="50" y="4" width="150" height="166" rx="13" class="l"/>
+<path d="M50 87H200" class="l"/><path d="M50 83h9v8h-9zM191 83h9v8h-9z" class="fi"/>
+<rect x="60" y="13" width="130" height="66" rx="3" class="thin"/>
+<g clip-path="url(#s)">
+ <path d="M60 69H190" class="l"/>
+ <path d="M150 30h4v-4h4v4h4v4h-4v4h-4v-4h-4z" class="fm bob"/>
+ <g class="run"><path d="M118 57h14v12h-14z" class="fa"/></g>
+ <g class="hop"><path d="M84 49h10v4h3v6h-3v3h3v6h-4v-4h-5v4h-4v-6h-3v-6h3z" class="fk"/></g>
+</g>
+<path d="M82 113h12v10h10v12h-10v10h-12v-10h-10v-12h10z" class="l"/>
+<circle cx="174" cy="118" r="10" class="l"/><circle cx="174" cy="118" r="7" class="fa press" fill-opacity=".25"/>
+<circle cx="150" cy="136" r="10" class="l"/>
+<path d="M108 158h14M130 158h14" class="l"/></g><text x="366" y="40" font-size="13" class="m fa" >FLOOR 3 · THE BROWSER</text><text x="366" y="74" font-size="30" class="" font-weight="700">PocketFold</text><text x="366" y="104" font-size="17" class="" >Nine handhelds and consoles in one browser tab, with</text><text x="366" y="127" font-size="17" class="" >controls that line up with the fold.</text><text x="366" y="176" font-size="14" class="m mute" >JavaScript · WebAssembly · no framework</text></svg>
